@@ -19,6 +19,6 @@ A friend and I built **[Plan&Ride](https://par.karafa.net)** because checking a 
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=html,css,js,php,idea,eclipse,discord,apple,windows,linux&theme=dark">
-  <img src="https://skillicons.dev/icons?i=html,css,js,php,idea,eclipse,discord,apple,windows,linux&theme=light" alt="HTML, CSS, JavaScript, PHP, IntelliJ IDEA, Eclipse, Discord, macOS, Windows, Linux">
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=html,css,js,php,cpp,vscode,idea,eclipse,androidstudio,discord,apple,windows,linux&theme=dark">
+  <img src="https://skillicons.dev/icons?i=html,css,js,php,cpp,vscode,idea,eclipse,androidstudio,discord,apple,windows,linux&theme=light" alt="HTML, CSS, JavaScript, PHP, C++, VS Code, IntelliJ IDEA, Eclipse, Android Studio, Discord, macOS, Windows, Linux">
 </picture>
