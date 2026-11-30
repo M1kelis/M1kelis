@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <img src="assets/hero-light.svg" width="100%" alt="Mikel (M1kelis), software developer. I build things for the web.">
+  <img src="assets/hero-light.svg" width="100%" alt="Mikel (M1kelis). Software developer, co-founder of KSJD apps and Plan&amp;Ride, tester at Grandify.eu.">
 </picture>
 
 <br>
