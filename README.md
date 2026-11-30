@@ -5,6 +5,12 @@
 
 <br>
 
+<a href="https://par.karafa.net"><img src="assets/planride.svg" width="100%" alt="Plan&Ride, a free open-source app for Slovak buses: live departures, connection planner and bus tracking."></a>
+
+A friend and I built **[Plan&Ride](https://par.karafa.net)** because checking a Slovak bus shouldn't take three websites. It shows live departures from any stop, plans connections and tracks where your bus is right now. It's free and open source.
+
+<br>
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=html,css,js,php,idea,eclipse,discord,apple,windows,linux&theme=dark">
   <img src="https://skillicons.dev/icons?i=html,css,js,php,idea,eclipse,discord,apple,windows,linux&theme=light" alt="HTML, CSS, JavaScript, PHP, IntelliJ IDEA, Eclipse, Discord, macOS, Windows, Linux">
